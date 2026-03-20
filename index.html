@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="index.css">
+<title>Kampüs Kitap Takası</title>
+</head>
+
+<body>
+
+<div class="phone">
+
+<div class="header">
+Kampüs Kitap Takası
+</div>
+
+<div class="search">
+<input id="search" placeholder="Kitap ara...">
+</div>
+
+<div class="list" id="list"></div>
+
+<div class="pagination">
+<button onclick="prevPage()">Önceki</button>
+<span id="page"></span>
+<button onclick="nextPage()">Sonraki</button>
+</div>
+
+<button class="add" onclick="openForm()">Kitap Ekle</button>
+
+</div>
+
+<div class="modal" id="modal">
+
+<div class="form">
+
+<input id="title" placeholder="Kitap Adı">
+<input id="price" placeholder="Fiyat">
+<input id="condition" placeholder="Durum">
+
+<button class="save" onclick="saveBook()">Kaydet</button>
+
+</div>
+
+</div>
+
+
+<script src="index.js"></script>
+
+</body>
+</html>
